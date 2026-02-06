@@ -1,0 +1,21 @@
+Shift + Insert
+# build output
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# binaries
+*.o
+*.a
+*.so
+*.out
+
+# editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
